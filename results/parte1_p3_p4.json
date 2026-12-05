@@ -1,0 +1,1421 @@
+{
+  "config": {
+    "R": 100,
+    "max_it": 1000,
+    "t": 300,
+    "casas_moda": 1,
+    "seed_base": {
+      "3": 3000,
+      "4": 4000
+    },
+    "seeds_robustez": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ]
+  },
+  "3": {
+    "busca": {
+      "HC": {
+        "menor": 0.9,
+        "linhas": [
+          {
+            "eps": 0.1,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.959617146805758,
+            "acertou": false
+          },
+          {
+            "eps": 0.15,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.959995006485606,
+            "acertou": false
+          },
+          {
+            "eps": 0.2,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960265869292908,
+            "acertou": false
+          },
+          {
+            "eps": 0.25,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960357676294967,
+            "acertou": false
+          },
+          {
+            "eps": 0.3,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960374737368925,
+            "acertou": false
+          },
+          {
+            "eps": 0.35,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960394311346649,
+            "acertou": false
+          },
+          {
+            "eps": 0.4,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960471401503057,
+            "acertou": false
+          },
+          {
+            "eps": 0.45,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960451735397935,
+            "acertou": false
+          },
+          {
+            "eps": 0.5,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960502194755756,
+            "acertou": false
+          },
+          {
+            "eps": 0.55,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960567695550166,
+            "acertou": false
+          },
+          {
+            "eps": 0.6,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960603674248455,
+            "acertou": false
+          },
+          {
+            "eps": 0.65,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960608849153768,
+            "acertou": false
+          },
+          {
+            "eps": 0.7,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960640134639783,
+            "acertou": false
+          },
+          {
+            "eps": 0.75,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960707433900453,
+            "acertou": false
+          },
+          {
+            "eps": 0.8,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960727498831009,
+            "acertou": false
+          },
+          {
+            "eps": 0.85,
+            "moda_x": [
+              -8.0,
+              -8.0
+            ],
+            "freq": 100,
+            "f_media": 15.960721818260357,
+            "acertou": false
+          },
+          {
+            "eps": 0.9,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 59,
+            "f_media": 1.474846270630379,
+            "acertou": true
+          },
+          {
+            "eps": 0.95,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 71,
+            "f_media": 0.1792699987844868,
+            "acertou": true
+          },
+          {
+            "eps": 1.0,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 67,
+            "f_media": 0.2036513842550863,
+            "acertou": true
+          },
+          {
+            "eps": 1.05,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 67,
+            "f_media": 0.20663686041698562,
+            "acertou": true
+          },
+          {
+            "eps": 1.1,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 59,
+            "f_media": 0.23217106377974134,
+            "acertou": true
+          },
+          {
+            "eps": 1.15,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 55,
+            "f_media": 0.29397855757025876,
+            "acertou": true
+          },
+          {
+            "eps": 1.2,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 63,
+            "f_media": 0.21951093317415465,
+            "acertou": true
+          },
+          {
+            "eps": 1.25,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 51,
+            "f_media": 0.2980858257474619,
+            "acertou": true
+          },
+          {
+            "eps": 1.3,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 57,
+            "f_media": 0.26140584371887704,
+            "acertou": true
+          },
+          {
+            "eps": 1.35,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 42,
+            "f_media": 0.32743155715785727,
+            "acertou": true
+          },
+          {
+            "eps": 1.4,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 45,
+            "f_media": 0.3109030307214827,
+            "acertou": true
+          },
+          {
+            "eps": 1.45,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 49,
+            "f_media": 0.3073092166708509,
+            "acertou": true
+          },
+          {
+            "eps": 1.5,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 44,
+            "f_media": 0.3043052468273829,
+            "acertou": true
+          },
+          {
+            "eps": 2.0,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 23,
+            "f_media": 0.5167828757114925,
+            "acertou": true
+          },
+          {
+            "eps": 3.0,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 15,
+            "f_media": 0.8415911530821983,
+            "acertou": true
+          }
+        ],
+        "robustez": 5
+      },
+      "LRS": {
+        "menor": 0.25,
+        "linhas": [
+          {
+            "sigma": 0.05,
+            "moda_x": [
+              1.0,
+              6.0
+            ],
+            "freq": 3,
+            "f_media": 10.498957096902894,
+            "acertou": false
+          },
+          {
+            "sigma": 0.1,
+            "moda_x": [
+              5.0,
+              -4.0
+            ],
+            "freq": 3,
+            "f_media": 10.856649045899166,
+            "acertou": false
+          },
+          {
+            "sigma": 0.15,
+            "moda_x": [
+              -1.0,
+              7.0
+            ],
+            "freq": 4,
+            "f_media": 11.616947818388166,
+            "acertou": false
+          },
+          {
+            "sigma": 0.2,
+            "moda_x": [
+              6.0,
+              -3.0
+            ],
+            "freq": 4,
+            "f_media": 10.910644092682737,
+            "acertou": false
+          },
+          {
+            "sigma": 0.25,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 10,
+            "f_media": 9.997533075428889,
+            "acertou": true
+          },
+          {
+            "sigma": 0.3,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 43,
+            "f_media": 6.463280375019408,
+            "acertou": true
+          },
+          {
+            "sigma": 0.35,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 77,
+            "f_media": 2.1465550958126953,
+            "acertou": true
+          },
+          {
+            "sigma": 0.4,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 96,
+            "f_media": 0.22198629138904905,
+            "acertou": true
+          },
+          {
+            "sigma": 0.45,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 98,
+            "f_media": 0.08981434693387819,
+            "acertou": true
+          },
+          {
+            "sigma": 0.5,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 91,
+            "f_media": 0.11755966277330283,
+            "acertou": true
+          },
+          {
+            "sigma": 0.55,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 92,
+            "f_media": 0.11440022031991745,
+            "acertou": true
+          },
+          {
+            "sigma": 0.6,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 91,
+            "f_media": 0.12316797275141589,
+            "acertou": true
+          },
+          {
+            "sigma": 0.65,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 88,
+            "f_media": 0.1381436578491587,
+            "acertou": true
+          },
+          {
+            "sigma": 0.7,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 78,
+            "f_media": 0.17051613385035416,
+            "acertou": true
+          },
+          {
+            "sigma": 0.75,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 81,
+            "f_media": 0.15536908338802424,
+            "acertou": true
+          },
+          {
+            "sigma": 0.8,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 73,
+            "f_media": 0.1808380655763242,
+            "acertou": true
+          },
+          {
+            "sigma": 0.85,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 66,
+            "f_media": 0.21473907482924115,
+            "acertou": true
+          },
+          {
+            "sigma": 0.9,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 61,
+            "f_media": 0.23211603601938538,
+            "acertou": true
+          },
+          {
+            "sigma": 0.95,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 56,
+            "f_media": 0.2717007075238799,
+            "acertou": true
+          },
+          {
+            "sigma": 0.99,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 50,
+            "f_media": 0.2740985480581227,
+            "acertou": true
+          }
+        ],
+        "robustez": 5
+      }
+    },
+    "final": {
+      "HC": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 4.440892098500626e-16,
+        "f_media_classe_modal": 0.13105090124481655,
+        "freq": 59,
+        "f_media": 1.474846270630379,
+        "f_std": 3.7947891535785523,
+        "f_melhor": 0.03636325891421466,
+        "f_pior": 15.564799355640217,
+        "iter_media": 884.0,
+        "moda_3casas_x": [
+          0.007,
+          0.039
+        ],
+        "moda_3casas_f": 0.155,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "eps": 0.9
+        },
+        "hp_txt": "eps=0.9"
+      },
+      "LRS": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 4.440892098500626e-16,
+        "f_media_classe_modal": 0.06257706423377743,
+        "freq": 10,
+        "f_media": 9.997533075428889,
+        "f_std": 4.230164439903263,
+        "f_melhor": 0.02453259634347349,
+        "f_pior": 15.133736481304068,
+        "iter_media": 616.07,
+        "moda_3casas_x": [
+          -4.98,
+          1.992
+        ],
+        "moda_3casas_f": 10.645,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "sigma": 0.25
+        },
+        "hp_txt": "sigma=0.25"
+      },
+      "GRS": {
+        "moda_x": [
+          0.3,
+          0.1
+        ],
+        "f_moda": 2.3089784414283163,
+        "f_media_classe_modal": 2.2974493332710506,
+        "freq": 5,
+        "f_media": 2.368503283740878,
+        "f_std": 0.8294873551493918,
+        "f_melhor": 0.38527519926140785,
+        "f_pior": 3.9903200290454,
+        "iter_media": 544.47,
+        "moda_3casas_x": [
+          -0.236,
+          0.096
+        ],
+        "moda_3casas_f": 1.851,
+        "moda_3casas_freq": 1,
+        "acertou": false,
+        "hp": {},
+        "hp_txt": "-"
+      }
+    },
+    "sensibilidade_t": [
+      {
+        "t": 100,
+        "HC": {
+          "f_media": 9.831838008342404,
+          "freq": 18
+        },
+        "LRS": {
+          "f_media": 10.866224025477385,
+          "freq": 3
+        },
+        "GRS": {
+          "f_media": 3.0960261298023233,
+          "freq": 3
+        }
+      },
+      {
+        "t": 200,
+        "HC": {
+          "f_media": 2.4377342248602636,
+          "freq": 54
+        },
+        "LRS": {
+          "f_media": 9.716919584471578,
+          "freq": 14
+        },
+        "GRS": {
+          "f_media": 2.671279909218662,
+          "freq": 4
+        }
+      },
+      {
+        "t": 300,
+        "HC": {
+          "f_media": 1.474846270630379,
+          "freq": 59
+        },
+        "LRS": {
+          "f_media": 9.997533075428889,
+          "freq": 10
+        },
+        "GRS": {
+          "f_media": 2.368503283740878,
+          "freq": 5
+        }
+      }
+    ],
+    "recomendado": {
+      "HC": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 4.440892098500626e-16,
+        "f_media_classe_modal": 0.11726159157384561,
+        "freq": 71,
+        "f_media": 0.1792699987844868,
+        "f_std": 0.12057066253098149,
+        "f_melhor": 0.002424027893021208,
+        "f_pior": 0.5591523716928823,
+        "iter_media": 786.67,
+        "moda_3casas_x": [
+          -0.064,
+          -0.009
+        ],
+        "moda_3casas_f": 0.29,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "eps": 0.95
+        },
+        "hp_txt": "eps=0.95"
+      },
+      "LRS": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 4.440892098500626e-16,
+        "f_media_classe_modal": 0.08609412695014729,
+        "freq": 98,
+        "f_media": 0.08981434693387819,
+        "f_std": 0.057358704111264217,
+        "f_melhor": 0.0008607985929001138,
+        "f_pior": 0.27748798804979957,
+        "iter_media": 668.6,
+        "moda_3casas_x": [
+          0.019,
+          0.015
+        ],
+        "moda_3casas_f": 0.083,
+        "moda_3casas_freq": 2,
+        "acertou": true,
+        "hp": {
+          "sigma": 0.45
+        },
+        "hp_txt": "sigma=0.45"
+      }
+    },
+    "analise": "A função Ackley é altamente multimodal: possui um mínimo local aproximadamente em cada ponto de coordenadas inteiras do domínio, e apenas (0,0) é o mínimo global (f* = 0). O Hill Climbing, que obrigatoriamente parte do canto inferior (-8.00, -8.00), fica preso no mínimo local mais próximo do ponto inicial para vizinhanças pequenas: com eps <= 0.85 a moda das 100 rodadas permanece no mínimo local junto ao canto (-8.0, -8.0) (f ~ 15.96), pois nenhum vizinho a distância <= eps é melhor que a bacia atual. Somente quando eps alcança **0.9** - da ordem do espaçamento entre mínimos locais (1,0) - a vizinhança passa a 'saltar' para bacias vizinhas melhores, e o HC consegue descer em direção a (0,0). Ou seja, o HC encontra o ótimo neste problema, mas apenas porque eps é grande o suficiente para atravessar as barreiras entre mínimos locais; com o eps mínimo, a moda (0,0) aparece em 59/100 rodadas e f média = 1.4748 (desvio 3.7948, pior 15.5648), mostrando que parte das rodadas ainda termina em mínimos locais. Esse eps está no limiar de transição (robustez: moda em (0,0) em 5/5 sementes extras); o eps de menor f média na grade (eps=0.95) dá moda (0,0) em 71/100 rodadas e f média 0.1793.\n\nO LRS, por iniciar em ponto aleatório e usar perturbação gaussiana (cauda ilimitada), escapa de mínimos locais mais facilmente; o menor sigma que leva a moda a (0,0) é **0.25**. Para sigma menores a perturbação raramente ultrapassa a bacia de atração inicial, e cada rodada termina num mínimo local diferente (moda com frequência muito baixa, f média alta). No sigma escolhido, 10/100 rodadas caem na bacia de (0,0) (moda por maioria relativa: as demais se espalham por vários mínimos locais), f média = 9.9975; com sigma=0.45 (menor f média) a frequência sobe para 98/100 e a f média cai para 0.0898. O GRS, que não usa informação local, chega a regiões próximas do ótimo (melhor f = 0.3853), mas não refina a solução: suas soluções se espalham ao redor de (0,0) sem se concentrar em nenhum ponto, e a moda tem frequência de apenas 5/100 em (0.3, 0.1), que não é o ótimo. Com os hiperparâmetros mínimos, a ordem por f média é HC < GRS < LRS; com os recomendados, HC e LRS superam claramente o GRS (0.1793 e 0.0898 vs 2.3685). Em resumo: em funções multimodais, a escala da perturbação (eps/sigma) em relação à distância entre mínimos locais é o fator decisivo, e o ponto inicial fixo no limite inferior penaliza o HC."
+  },
+  "4": {
+    "busca": {
+      "HC": {
+        "menor": 0.95,
+        "linhas": [
+          {
+            "eps": 0.1,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 100,
+            "f_media": 49.753076148948374,
+            "acertou": false
+          },
+          {
+            "eps": 0.15,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 100,
+            "f_media": 49.75709490662468,
+            "acertou": false
+          },
+          {
+            "eps": 0.2,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 100,
+            "f_media": 49.768504094725216,
+            "acertou": false
+          },
+          {
+            "eps": 0.25,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 99,
+            "f_media": 49.77878967167907,
+            "acertou": false
+          },
+          {
+            "eps": 0.3,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 97,
+            "f_media": 49.78837931270076,
+            "acertou": false
+          },
+          {
+            "eps": 0.35,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 96,
+            "f_media": 49.81169718735311,
+            "acertou": false
+          },
+          {
+            "eps": 0.4,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 81,
+            "f_media": 49.83300181514031,
+            "acertou": false
+          },
+          {
+            "eps": 0.45,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 86,
+            "f_media": 49.87696602512792,
+            "acertou": false
+          },
+          {
+            "eps": 0.5,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 87,
+            "f_media": 49.870984115477725,
+            "acertou": false
+          },
+          {
+            "eps": 0.55,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 83,
+            "f_media": 49.917006316542704,
+            "acertou": false
+          },
+          {
+            "eps": 0.6,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 76,
+            "f_media": 49.73544037625542,
+            "acertou": false
+          },
+          {
+            "eps": 0.65,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 67,
+            "f_media": 48.99614046972481,
+            "acertou": false
+          },
+          {
+            "eps": 0.7,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 60,
+            "f_media": 47.05461875743919,
+            "acertou": false
+          },
+          {
+            "eps": 0.75,
+            "moda_x": [
+              -5.0,
+              -5.0
+            ],
+            "freq": 25,
+            "f_media": 38.04815309310314,
+            "acertou": false
+          },
+          {
+            "eps": 0.8,
+            "moda_x": [
+              -4.0,
+              -3.0
+            ],
+            "freq": 13,
+            "f_media": 23.614271724415506,
+            "acertou": false
+          },
+          {
+            "eps": 0.85,
+            "moda_x": [
+              -2.0,
+              -2.0
+            ],
+            "freq": 12,
+            "f_media": 11.300291239865079,
+            "acertou": false
+          },
+          {
+            "eps": 0.9,
+            "moda_x": [
+              -1.0,
+              -1.0
+            ],
+            "freq": 17,
+            "f_media": 4.765402206094786,
+            "acertou": false
+          },
+          {
+            "eps": 0.95,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 25,
+            "f_media": 1.953510315642523,
+            "acertou": true
+          },
+          {
+            "eps": 1.0,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 54,
+            "f_media": 0.7388794498941433,
+            "acertou": true
+          },
+          {
+            "eps": 1.05,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 64,
+            "f_media": 0.5295954858119596,
+            "acertou": true
+          },
+          {
+            "eps": 1.1,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 61,
+            "f_media": 0.5755163725143849,
+            "acertou": true
+          },
+          {
+            "eps": 1.15,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 58,
+            "f_media": 0.587875683053833,
+            "acertou": true
+          },
+          {
+            "eps": 1.2,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 58,
+            "f_media": 0.5573807351899348,
+            "acertou": true
+          },
+          {
+            "eps": 1.25,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 55,
+            "f_media": 0.6110245615485441,
+            "acertou": true
+          },
+          {
+            "eps": 1.3,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 54,
+            "f_media": 0.5974574137688328,
+            "acertou": true
+          },
+          {
+            "eps": 1.35,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 43,
+            "f_media": 0.6904178551898558,
+            "acertou": true
+          },
+          {
+            "eps": 1.4,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 46,
+            "f_media": 0.6922124345313236,
+            "acertou": true
+          },
+          {
+            "eps": 1.45,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 40,
+            "f_media": 0.7469941309499778,
+            "acertou": true
+          },
+          {
+            "eps": 1.5,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 44,
+            "f_media": 0.7401000897668447,
+            "acertou": true
+          },
+          {
+            "eps": 2.0,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 26,
+            "f_media": 1.048409975886323,
+            "acertou": true
+          },
+          {
+            "eps": 3.0,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 18,
+            "f_media": 1.4014560913905254,
+            "acertou": true
+          }
+        ],
+        "robustez": 3
+      },
+      "LRS": {
+        "menor": 0.4,
+        "linhas": [
+          {
+            "sigma": 0.05,
+            "moda_x": [
+              0.0,
+              3.0
+            ],
+            "freq": 5,
+            "f_media": 18.070681589370288,
+            "acertou": false
+          },
+          {
+            "sigma": 0.1,
+            "moda_x": [
+              3.0,
+              4.0
+            ],
+            "freq": 6,
+            "f_media": 17.938062611361442,
+            "acertou": false
+          },
+          {
+            "sigma": 0.15,
+            "moda_x": [
+              1.0,
+              3.0
+            ],
+            "freq": 6,
+            "f_media": 18.531112549641453,
+            "acertou": false
+          },
+          {
+            "sigma": 0.2,
+            "moda_x": [
+              2.0,
+              3.0
+            ],
+            "freq": 3,
+            "f_media": 17.319785502261105,
+            "acertou": false
+          },
+          {
+            "sigma": 0.25,
+            "moda_x": [
+              -3.0,
+              3.0
+            ],
+            "freq": 4,
+            "f_media": 17.567373310231616,
+            "acertou": false
+          },
+          {
+            "sigma": 0.3,
+            "moda_x": [
+              0.0,
+              2.0
+            ],
+            "freq": 6,
+            "f_media": 12.16159701035411,
+            "acertou": false
+          },
+          {
+            "sigma": 0.35,
+            "moda_x": [
+              -1.0,
+              1.0
+            ],
+            "freq": 7,
+            "f_media": 6.158699153801078,
+            "acertou": false
+          },
+          {
+            "sigma": 0.4,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 18,
+            "f_media": 3.130380652881362,
+            "acertou": true
+          },
+          {
+            "sigma": 0.45,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 35,
+            "f_media": 1.607331168464507,
+            "acertou": true
+          },
+          {
+            "sigma": 0.5,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 42,
+            "f_media": 1.1968124691849131,
+            "acertou": true
+          },
+          {
+            "sigma": 0.55,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 51,
+            "f_media": 0.764555931616087,
+            "acertou": true
+          },
+          {
+            "sigma": 0.6,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 56,
+            "f_media": 0.6464303706018977,
+            "acertou": true
+          },
+          {
+            "sigma": 0.65,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 57,
+            "f_media": 0.7017995590138798,
+            "acertou": true
+          },
+          {
+            "sigma": 0.7,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 53,
+            "f_media": 0.6740153056602022,
+            "acertou": true
+          },
+          {
+            "sigma": 0.75,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 64,
+            "f_media": 0.5754151648311591,
+            "acertou": true
+          },
+          {
+            "sigma": 0.8,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 47,
+            "f_media": 0.7676770797303285,
+            "acertou": true
+          },
+          {
+            "sigma": 0.85,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 46,
+            "f_media": 0.7546716460347039,
+            "acertou": true
+          },
+          {
+            "sigma": 0.9,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 51,
+            "f_media": 0.8385152536170872,
+            "acertou": true
+          },
+          {
+            "sigma": 0.95,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 45,
+            "f_media": 0.8044746823192582,
+            "acertou": true
+          },
+          {
+            "sigma": 0.99,
+            "moda_x": [
+              0.0,
+              0.0
+            ],
+            "freq": 44,
+            "f_media": 0.795363177146055,
+            "acertou": true
+          }
+        ],
+        "robustez": 5
+      }
+    },
+    "final": {
+      "HC": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 0.0,
+        "f_media_classe_modal": 0.21775833542615936,
+        "freq": 25,
+        "f_media": 1.953510315642523,
+        "f_std": 2.0733141254712604,
+        "f_melhor": 0.0010900111886726904,
+        "f_pior": 10.019221321069464,
+        "iter_media": 775.96,
+        "moda_3casas_x": [
+          -0.072,
+          -1.003
+        ],
+        "moda_3casas_f": 2.03,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "eps": 0.95
+        },
+        "hp_txt": "eps=0.95"
+      },
+      "LRS": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 0.0,
+        "f_media_classe_modal": 0.1707248955096208,
+        "freq": 18,
+        "f_media": 3.130380652881362,
+        "f_std": 3.4289941457100173,
+        "f_melhor": 0.002270947535578216,
+        "f_pior": 18.32234350058221,
+        "iter_media": 766.4,
+        "moda_3casas_x": [
+          0.013,
+          0.978
+        ],
+        "moda_3casas_f": 1.085,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "sigma": 0.4
+        },
+        "hp_txt": "sigma=0.4"
+      },
+      "GRS": {
+        "moda_x": [
+          0.1,
+          -1.0
+        ],
+        "f_moda": 2.9198300562505253,
+        "f_media_classe_modal": 2.310135345252254,
+        "freq": 6,
+        "f_media": 2.625046191470832,
+        "f_std": 1.3546062461351758,
+        "f_melhor": 0.2307745942624866,
+        "f_pior": 6.622919373265692,
+        "iter_media": 506.83,
+        "moda_3casas_x": [
+          0.034,
+          -0.089
+        ],
+        "moda_3casas_f": 1.77,
+        "moda_3casas_freq": 1,
+        "acertou": false,
+        "hp": {},
+        "hp_txt": "-"
+      }
+    },
+    "sensibilidade_t": [
+      {
+        "t": 100,
+        "HC": {
+          "f_media": 6.385849906708477,
+          "freq": 6
+        },
+        "LRS": {
+          "f_media": 8.29098919106809,
+          "freq": 6
+        },
+        "GRS": {
+          "f_media": 4.005817274101922,
+          "freq": 3
+        }
+      },
+      {
+        "t": 200,
+        "HC": {
+          "f_media": 2.953307238506431,
+          "freq": 15
+        },
+        "LRS": {
+          "f_media": 4.182694143909314,
+          "freq": 10
+        },
+        "GRS": {
+          "f_media": 2.876326718144164,
+          "freq": 6
+        }
+      },
+      {
+        "t": 300,
+        "HC": {
+          "f_media": 1.953510315642523,
+          "freq": 25
+        },
+        "LRS": {
+          "f_media": 3.130380652881362,
+          "freq": 18
+        },
+        "GRS": {
+          "f_media": 2.625046191470832,
+          "freq": 6
+        }
+      }
+    ],
+    "recomendado": {
+      "HC": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 0.0,
+        "f_media_classe_modal": 0.23938808065594228,
+        "freq": 64,
+        "f_media": 0.5295954858119596,
+        "f_std": 0.4373340482661657,
+        "f_melhor": 0.0030454153020702535,
+        "f_pior": 1.6392665652177172,
+        "iter_media": 689.65,
+        "moda_3casas_x": [
+          -0.01,
+          0.01
+        ],
+        "moda_3casas_f": 0.039,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "eps": 1.05
+        },
+        "hp_txt": "eps=1.05"
+      },
+      "LRS": {
+        "moda_x": [
+          0.0,
+          0.0
+        ],
+        "f_moda": 0.0,
+        "f_media_classe_modal": 0.25394187514615646,
+        "freq": 64,
+        "f_media": 0.5754151648311591,
+        "f_std": 0.5064314938840534,
+        "f_melhor": 0.0024282179325414432,
+        "f_pior": 2.209194758993556,
+        "iter_media": 664.68,
+        "moda_3casas_x": [
+          0.019,
+          -0.017
+        ],
+        "moda_3casas_f": 0.128,
+        "moda_3casas_freq": 1,
+        "acertou": true,
+        "hp": {
+          "sigma": 0.75
+        },
+        "hp_txt": "sigma=0.75"
+      }
+    },
+    "analise": "A função Rastrigin 2D é altamente multimodal: possui um mínimo local aproximadamente em cada ponto de coordenadas inteiras do domínio, e apenas (0,0) é o mínimo global (f* = 0). O Hill Climbing, que obrigatoriamente parte do canto inferior (-5.12, -5.12), fica preso no mínimo local mais próximo do ponto inicial para vizinhanças pequenas: com eps <= 0.75 a moda das 100 rodadas permanece no mínimo local junto ao canto (-5.0, -5.0) (f ~ 49.75), pois nenhum vizinho a distância <= eps é melhor que a bacia atual. Com eps um pouco maior (0.80, 0.85, 0.90) o HC já escapa do canto, mas para em mínimos locais intermediários ((-4.0, -3.0), (-2.0, -2.0), (-1.0, -1.0)). Somente quando eps alcança **0.95** - da ordem do espaçamento entre mínimos locais (1,0) - a vizinhança passa a 'saltar' para bacias vizinhas melhores, e o HC consegue descer em direção a (0,0). Ou seja, o HC encontra o ótimo neste problema, mas apenas porque eps é grande o suficiente para atravessar as barreiras entre mínimos locais; com o eps mínimo, a moda (0,0) aparece em 25/100 rodadas e f média = 1.9535 (desvio 2.0733, pior 10.0192), mostrando que parte das rodadas ainda termina em mínimos locais. Esse eps está no limiar de transição (robustez: moda em (0,0) em 3/5 sementes extras); o eps de menor f média na grade (eps=1.05) dá moda (0,0) em 64/100 rodadas e f média 0.5296.\n\nO LRS, por iniciar em ponto aleatório e usar perturbação gaussiana (cauda ilimitada), escapa de mínimos locais mais facilmente; o menor sigma que leva a moda a (0,0) é **0.4**. Para sigma menores a perturbação raramente ultrapassa a bacia de atração inicial, e cada rodada termina num mínimo local diferente (moda com frequência muito baixa, f média alta). No sigma escolhido, 18/100 rodadas caem na bacia de (0,0) (moda por maioria relativa: as demais se espalham por vários mínimos locais), f média = 3.1304; com sigma=0.75 (menor f média) a frequência sobe para 64/100 e a f média cai para 0.5754. O GRS, que não usa informação local, chega a regiões próximas do ótimo (melhor f = 0.2308), mas não refina a solução: suas soluções se espalham ao redor de (0,0) sem se concentrar em nenhum ponto, e a moda tem frequência de apenas 6/100 em (0.1, -1.0), que não é o ótimo. Com os hiperparâmetros mínimos, a ordem por f média é HC < GRS < LRS; com os recomendados, HC e LRS superam claramente o GRS (0.5296 e 0.5754 vs 2.6250). Em resumo: em funções multimodais, a escala da perturbação (eps/sigma) em relação à distância entre mínimos locais é o fator decisivo, e o ponto inicial fixo no limite inferior penaliza o HC."
+  }
+}
